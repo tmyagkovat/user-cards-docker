@@ -1,0 +1,177 @@
+.user-card {
+  position: relative;
+  background: rgba(20, 20, 20, 0.8);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(230, 57, 70, 0.2);
+  border-radius: 1.5rem;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.light .user-card {
+  background: rgba(255, 255, 255, 0.9);
+  border-color: rgba(230, 57, 70, 0.3);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.dark .user-card {
+  box-shadow: 0 4px 30px rgba(230, 57, 70, 0.08);
+}
+
+.user-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(230, 57, 70, 0.6);
+}
+
+.dark .user-card:hover {
+  box-shadow: 0 8px 40px rgba(230, 57, 70, 0.2);
+}
+
+.light .user-card:hover {
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.card-glow {
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(
+    circle at center,
+    rgba(230, 57, 70, 0.06) 0%,
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+.card-avatar-wrapper {
+  position: relative;
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 1.2rem;
+}
+
+.card-avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  position: relative;
+  z-index: 2;
+}
+
+.avatar-border {
+  position: absolute;
+  inset: -3px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #e63946, #ff6b6b, #e63946);
+  z-index: 1;
+  animation: rotateBorder 3s linear infinite;
+}
+
+@keyframes rotateBorder {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.card-name {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+
+.dark .card-name {
+  color: #fff;
+}
+
+.light .card-name {
+  color: #1a1a1a;
+}
+
+.card-role {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #e63946;
+  background: rgba(230, 57, 70, 0.1);
+  padding: 0.25rem 0.75rem;
+  border-radius: 1rem;
+  margin-bottom: 1rem;
+  letter-spacing: 0.02em;
+}
+
+.card-bio {
+  font-size: 0.9rem;
+  font-style: italic;
+  margin-bottom: 1.2rem;
+  opacity: 0.7;
+  line-height: 1.5;
+}
+
+.card-stats {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+  padding: 0.8rem 0;
+  border-top: 1px solid rgba(230, 57, 70, 0.15);
+  border-bottom: 1px solid rgba(230, 57, 70, 0.15);
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-value {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #e63946;
+}
+
+.stat-label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.5;
+}
+
+.stat-divider {
+  width: 1px;
+  height: 30px;
+  background: rgba(230, 57, 70, 0.2);
+}
+
+.card-btn {
+  width: 100%;
+  padding: 0.7rem;
+  border: 2px solid #e63946;
+  background: transparent;
+  color: #e63946;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  border-radius: 2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.card-btn:hover {
+  background: #e63946;
+  color: #fff;
+  box-shadow: 0 0 20px rgba(230, 57, 70, 0.4);
+}
+
+.light .card-btn {
+  color: #e63946;
+  border-color: #e63946;
+}
+
+.light .card-btn:hover {
+  background: #e63946;
+  color: #fff;
+}
